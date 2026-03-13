@@ -1,0 +1,5 @@
+{
+  "modelo": "Logistic Regression",
+  "auc_roc": 0.7397089759388576,
+  "n_features": 24
+}
